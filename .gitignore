@@ -1,0 +1,4 @@
+# Never commit gateway backups: they contain connection passwords
+*.gwbk
+# Local secrets
+*.env

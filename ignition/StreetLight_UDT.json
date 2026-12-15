@@ -1,0 +1,104 @@
+{
+  "name": "StreetLight",
+  "tagType": "UdtType",
+  "tags": [
+    {
+      "dataType": "Float4",
+      "historyEnabled": true,
+      "historyProvider": "StreetLightHistory",
+      "name": "Voltage",
+      "tagType": "AtomicTag",
+      "valueSource": "memory"
+    },
+    {
+      "alarms": [
+        {
+          "name": "Day Burner",
+          "priority": "Medium",
+          "setpointA": 2.0
+        },
+        {
+          "name": "Lamp Out",
+          "priority": "High",
+          "setpointA": 1.0
+        },
+        {
+          "name": "No Communication",
+          "priority": "High",
+          "setpointA": 3.0
+        }
+      ],
+      "historyEnabled": true,
+      "historyProvider": "StreetLightHistory",
+      "name": "FaultCode",
+      "tagType": "AtomicTag",
+      "valueSource": "memory"
+    },
+    {
+      "dataType": "Float8",
+      "name": "Latitude",
+      "tagType": "AtomicTag",
+      "valueSource": "memory"
+    },
+    {
+      "name": "RatedWatts",
+      "tagType": "AtomicTag",
+      "valueSource": "memory"
+    },
+    {
+      "dataType": "Float8",
+      "name": "Longitude",
+      "tagType": "AtomicTag",
+      "valueSource": "memory"
+    },
+    {
+      "dataType": "String",
+      "name": "Zone",
+      "tagType": "AtomicTag",
+      "valueSource": "memory"
+    },
+    {
+      "dataType": "DateTime",
+      "formatString": "yyyy-MM-dd h:mm:ss aa",
+      "name": "LastUpdate",
+      "tagType": "AtomicTag",
+      "valueSource": "memory"
+    },
+    {
+      "historyEnabled": true,
+      "historyProvider": "StreetLightHistory",
+      "name": "DimLevel",
+      "tagType": "AtomicTag",
+      "valueSource": "memory"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "Fault",
+      "tagType": "AtomicTag",
+      "valueSource": "memory"
+    },
+    {
+      "dataType": "Boolean",
+      "historyEnabled": true,
+      "historyProvider": "StreetLightHistory",
+      "name": "On",
+      "tagType": "AtomicTag",
+      "valueSource": "memory"
+    },
+    {
+      "dataType": "Float4",
+      "historyEnabled": true,
+      "historyProvider": "StreetLightHistory",
+      "name": "PowerW",
+      "tagType": "AtomicTag",
+      "valueSource": "memory"
+    },
+    {
+      "dataType": "String",
+      "name": "Street",
+      "tagType": "AtomicTag",
+      "valueSource": "memory"
+    }
+  ],
+  "typeId": ""
+}

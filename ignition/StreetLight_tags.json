@@ -1,0 +1,3356 @@
+{
+  "name": "StreetLights",
+  "tagType": "Folder",
+  "tags": [
+    {
+      "name": "SL-033",
+      "tagType": "UdtInstance",
+      "tags": [
+        {
+          "name": "LastUpdate",
+          "tagType": "AtomicTag",
+          "value": 1797300900305
+        },
+        {
+          "name": "RatedWatts",
+          "tagType": "AtomicTag",
+          "value": 150
+        },
+        {
+          "name": "Street",
+          "tagType": "AtomicTag",
+          "value": "Belt Line Rd"
+        },
+        {
+          "name": "FaultCode",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Voltage",
+          "tagType": "AtomicTag",
+          "value": 121.0
+        },
+        {
+          "name": "Latitude",
+          "tagType": "AtomicTag",
+          "value": 32.755
+        },
+        {
+          "name": "On",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "DimLevel",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "PowerW",
+          "tagType": "AtomicTag",
+          "value": 0.0
+        },
+        {
+          "name": "Zone",
+          "tagType": "AtomicTag",
+          "value": "South"
+        },
+        {
+          "name": "Longitude",
+          "tagType": "AtomicTag",
+          "value": -97.004
+        },
+        {
+          "name": "Fault",
+          "tagType": "AtomicTag",
+          "value": false
+        }
+      ],
+      "typeId": "StreetLight"
+    },
+    {
+      "name": "SL-029",
+      "tagType": "UdtInstance",
+      "tags": [
+        {
+          "name": "Zone",
+          "tagType": "AtomicTag",
+          "value": "South"
+        },
+        {
+          "name": "DimLevel",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "On",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "FaultCode",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Voltage",
+          "tagType": "AtomicTag",
+          "value": 120.8
+        },
+        {
+          "name": "Latitude",
+          "tagType": "AtomicTag",
+          "value": 32.752
+        },
+        {
+          "name": "PowerW",
+          "tagType": "AtomicTag",
+          "value": 0.0
+        },
+        {
+          "name": "Street",
+          "tagType": "AtomicTag",
+          "value": "Tarrant Rd"
+        },
+        {
+          "name": "RatedWatts",
+          "tagType": "AtomicTag",
+          "value": 100
+        },
+        {
+          "name": "LastUpdate",
+          "tagType": "AtomicTag",
+          "value": 1797300900305
+        },
+        {
+          "name": "Fault",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "Longitude",
+          "tagType": "AtomicTag",
+          "value": -96.986
+        }
+      ],
+      "typeId": "StreetLight"
+    },
+    {
+      "name": "SL-010",
+      "tagType": "UdtInstance",
+      "tags": [
+        {
+          "name": "On",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "FaultCode",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Latitude",
+          "tagType": "AtomicTag",
+          "value": 32.746
+        },
+        {
+          "name": "LastUpdate",
+          "tagType": "AtomicTag",
+          "value": 1797300900305
+        },
+        {
+          "name": "Voltage",
+          "tagType": "AtomicTag",
+          "value": 121.9
+        },
+        {
+          "name": "Fault",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "Zone",
+          "tagType": "AtomicTag",
+          "value": "North"
+        },
+        {
+          "name": "Longitude",
+          "tagType": "AtomicTag",
+          "value": -96.983
+        },
+        {
+          "name": "Street",
+          "tagType": "AtomicTag",
+          "value": "Great Southwest Pkwy"
+        },
+        {
+          "name": "PowerW",
+          "tagType": "AtomicTag",
+          "value": 0.0
+        },
+        {
+          "name": "RatedWatts",
+          "tagType": "AtomicTag",
+          "value": 100
+        },
+        {
+          "name": "DimLevel",
+          "tagType": "AtomicTag",
+          "value": 0
+        }
+      ],
+      "typeId": "StreetLight"
+    },
+    {
+      "name": "SL-044",
+      "tagType": "UdtInstance",
+      "tags": [
+        {
+          "name": "Voltage",
+          "tagType": "AtomicTag",
+          "value": 121.4
+        },
+        {
+          "name": "LastUpdate",
+          "tagType": "AtomicTag",
+          "value": 1797300900305
+        },
+        {
+          "name": "FaultCode",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Latitude",
+          "tagType": "AtomicTag",
+          "value": 32.758
+        },
+        {
+          "name": "On",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "Longitude",
+          "tagType": "AtomicTag",
+          "value": -97.001
+        },
+        {
+          "name": "Zone",
+          "tagType": "AtomicTag",
+          "value": "South"
+        },
+        {
+          "name": "Fault",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "PowerW",
+          "tagType": "AtomicTag",
+          "value": 0.0
+        },
+        {
+          "name": "Street",
+          "tagType": "AtomicTag",
+          "value": "Tarrant Rd"
+        },
+        {
+          "name": "RatedWatts",
+          "tagType": "AtomicTag",
+          "value": 100
+        },
+        {
+          "name": "DimLevel",
+          "tagType": "AtomicTag",
+          "value": 0
+        }
+      ],
+      "typeId": "StreetLight"
+    },
+    {
+      "name": "SL-036",
+      "tagType": "UdtInstance",
+      "tags": [
+        {
+          "name": "Street",
+          "tagType": "AtomicTag",
+          "value": "Main St"
+        },
+        {
+          "name": "Longitude",
+          "tagType": "AtomicTag",
+          "value": -96.995
+        },
+        {
+          "name": "RatedWatts",
+          "tagType": "AtomicTag",
+          "value": 150
+        },
+        {
+          "name": "Fault",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "FaultCode",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Latitude",
+          "tagType": "AtomicTag",
+          "value": 32.755
+        },
+        {
+          "name": "PowerW",
+          "tagType": "AtomicTag",
+          "value": 0.0
+        },
+        {
+          "name": "On",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "Zone",
+          "tagType": "AtomicTag",
+          "value": "South"
+        },
+        {
+          "name": "DimLevel",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "LastUpdate",
+          "tagType": "AtomicTag",
+          "value": 1797300900305
+        },
+        {
+          "name": "Voltage",
+          "tagType": "AtomicTag",
+          "value": 121.5
+        }
+      ],
+      "typeId": "StreetLight"
+    },
+    {
+      "name": "SL-007",
+      "tagType": "UdtInstance",
+      "tags": [
+        {
+          "name": "Fault",
+          "tagType": "AtomicTag",
+          "value": true
+        },
+        {
+          "name": "Street",
+          "tagType": "AtomicTag",
+          "value": "Carrier Pkwy"
+        },
+        {
+          "name": "DimLevel",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "PowerW",
+          "tagType": "AtomicTag",
+          "value": 0.0
+        },
+        {
+          "name": "On",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "LastUpdate",
+          "tagType": "AtomicTag",
+          "value": 1797300900305
+        },
+        {
+          "name": "Voltage",
+          "tagType": "AtomicTag",
+          "value": 120.8
+        },
+        {
+          "name": "RatedWatts",
+          "tagType": "AtomicTag",
+          "value": 100
+        },
+        {
+          "name": "FaultCode",
+          "tagType": "AtomicTag",
+          "value": 1
+        },
+        {
+          "name": "Latitude",
+          "tagType": "AtomicTag",
+          "value": 32.746
+        },
+        {
+          "name": "Zone",
+          "tagType": "AtomicTag",
+          "value": "North"
+        },
+        {
+          "name": "Longitude",
+          "tagType": "AtomicTag",
+          "value": -96.992
+        }
+      ],
+      "typeId": "StreetLight"
+    },
+    {
+      "name": "SL-019",
+      "tagType": "UdtInstance",
+      "tags": [
+        {
+          "name": "LastUpdate",
+          "tagType": "AtomicTag",
+          "value": 1797300900305
+        },
+        {
+          "name": "Street",
+          "tagType": "AtomicTag",
+          "value": "Tarrant Rd"
+        },
+        {
+          "name": "On",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "Zone",
+          "tagType": "AtomicTag",
+          "value": "North"
+        },
+        {
+          "name": "Longitude",
+          "tagType": "AtomicTag",
+          "value": -96.986
+        },
+        {
+          "name": "FaultCode",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Latitude",
+          "tagType": "AtomicTag",
+          "value": 32.749
+        },
+        {
+          "name": "Fault",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "PowerW",
+          "tagType": "AtomicTag",
+          "value": 0.0
+        },
+        {
+          "name": "DimLevel",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Voltage",
+          "tagType": "AtomicTag",
+          "value": 121.6
+        },
+        {
+          "name": "RatedWatts",
+          "tagType": "AtomicTag",
+          "value": 100
+        }
+      ],
+      "typeId": "StreetLight"
+    },
+    {
+      "name": "SL-002",
+      "tagType": "UdtInstance",
+      "tags": [
+        {
+          "name": "Fault",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "Zone",
+          "tagType": "AtomicTag",
+          "value": "North"
+        },
+        {
+          "name": "Longitude",
+          "tagType": "AtomicTag",
+          "value": -97.007
+        },
+        {
+          "name": "LastUpdate",
+          "tagType": "AtomicTag",
+          "value": 1797300900305
+        },
+        {
+          "name": "Voltage",
+          "tagType": "AtomicTag",
+          "value": 121.9
+        },
+        {
+          "name": "RatedWatts",
+          "tagType": "AtomicTag",
+          "value": 100
+        },
+        {
+          "name": "FaultCode",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Latitude",
+          "tagType": "AtomicTag",
+          "value": 32.746
+        },
+        {
+          "name": "Street",
+          "tagType": "AtomicTag",
+          "value": "Carrier Pkwy"
+        },
+        {
+          "name": "DimLevel",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "PowerW",
+          "tagType": "AtomicTag",
+          "value": 0.0
+        },
+        {
+          "name": "On",
+          "tagType": "AtomicTag",
+          "value": false
+        }
+      ],
+      "typeId": "StreetLight"
+    },
+    {
+      "name": "SL-015",
+      "tagType": "UdtInstance",
+      "tags": [
+        {
+          "name": "Zone",
+          "tagType": "AtomicTag",
+          "value": "North"
+        },
+        {
+          "name": "DimLevel",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "FaultCode",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Voltage",
+          "tagType": "AtomicTag",
+          "value": 121.1
+        },
+        {
+          "name": "Latitude",
+          "tagType": "AtomicTag",
+          "value": 32.749
+        },
+        {
+          "name": "LastUpdate",
+          "tagType": "AtomicTag",
+          "value": 1797300900305
+        },
+        {
+          "name": "Fault",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "Longitude",
+          "tagType": "AtomicTag",
+          "value": -96.998
+        },
+        {
+          "name": "Street",
+          "tagType": "AtomicTag",
+          "value": "Great Southwest Pkwy"
+        },
+        {
+          "name": "RatedWatts",
+          "tagType": "AtomicTag",
+          "value": 150
+        },
+        {
+          "name": "PowerW",
+          "tagType": "AtomicTag",
+          "value": 0.0
+        },
+        {
+          "name": "On",
+          "tagType": "AtomicTag",
+          "value": false
+        }
+      ],
+      "typeId": "StreetLight"
+    },
+    {
+      "name": "SL-025",
+      "tagType": "UdtInstance",
+      "tags": [
+        {
+          "name": "Longitude",
+          "tagType": "AtomicTag",
+          "value": -96.998
+        },
+        {
+          "name": "LastUpdate",
+          "tagType": "AtomicTag",
+          "value": 1797300900305
+        },
+        {
+          "name": "Street",
+          "tagType": "AtomicTag",
+          "value": "Great Southwest Pkwy"
+        },
+        {
+          "name": "Voltage",
+          "tagType": "AtomicTag",
+          "value": 118.6
+        },
+        {
+          "name": "RatedWatts",
+          "tagType": "AtomicTag",
+          "value": 100
+        },
+        {
+          "name": "DimLevel",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "PowerW",
+          "tagType": "AtomicTag",
+          "value": 0.0
+        },
+        {
+          "name": "On",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "FaultCode",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Latitude",
+          "tagType": "AtomicTag",
+          "value": 32.752
+        },
+        {
+          "name": "Zone",
+          "tagType": "AtomicTag",
+          "value": "North"
+        },
+        {
+          "name": "Fault",
+          "tagType": "AtomicTag",
+          "value": false
+        }
+      ],
+      "typeId": "StreetLight"
+    },
+    {
+      "name": "SL-018",
+      "tagType": "UdtInstance",
+      "tags": [
+        {
+          "name": "Zone",
+          "tagType": "AtomicTag",
+          "value": "North"
+        },
+        {
+          "name": "DimLevel",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "PowerW",
+          "tagType": "AtomicTag",
+          "value": 0.0
+        },
+        {
+          "name": "On",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "Fault",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "FaultCode",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Latitude",
+          "tagType": "AtomicTag",
+          "value": 32.749
+        },
+        {
+          "name": "Street",
+          "tagType": "AtomicTag",
+          "value": "Belt Line Rd"
+        },
+        {
+          "name": "Longitude",
+          "tagType": "AtomicTag",
+          "value": -96.989
+        },
+        {
+          "name": "LastUpdate",
+          "tagType": "AtomicTag",
+          "value": 1797300900305
+        },
+        {
+          "name": "RatedWatts",
+          "tagType": "AtomicTag",
+          "value": 150
+        },
+        {
+          "name": "Voltage",
+          "tagType": "AtomicTag",
+          "value": 118.4
+        }
+      ],
+      "typeId": "StreetLight"
+    },
+    {
+      "name": "SL-021",
+      "tagType": "UdtInstance",
+      "tags": [
+        {
+          "name": "On",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "Zone",
+          "tagType": "AtomicTag",
+          "value": "North"
+        },
+        {
+          "name": "FaultCode",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Voltage",
+          "tagType": "AtomicTag",
+          "value": 118.5
+        },
+        {
+          "name": "Latitude",
+          "tagType": "AtomicTag",
+          "value": 32.752
+        },
+        {
+          "name": "LastUpdate",
+          "tagType": "AtomicTag",
+          "value": 1797300900305
+        },
+        {
+          "name": "Longitude",
+          "tagType": "AtomicTag",
+          "value": -97.01
+        },
+        {
+          "name": "Fault",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "PowerW",
+          "tagType": "AtomicTag",
+          "value": 0.0
+        },
+        {
+          "name": "RatedWatts",
+          "tagType": "AtomicTag",
+          "value": 150
+        },
+        {
+          "name": "DimLevel",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Street",
+          "tagType": "AtomicTag",
+          "value": "Main St"
+        }
+      ],
+      "typeId": "StreetLight"
+    },
+    {
+      "name": "SL-028",
+      "tagType": "UdtInstance",
+      "tags": [
+        {
+          "name": "Zone",
+          "tagType": "AtomicTag",
+          "value": "South"
+        },
+        {
+          "name": "DimLevel",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "FaultCode",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Latitude",
+          "tagType": "AtomicTag",
+          "value": 32.752
+        },
+        {
+          "name": "PowerW",
+          "tagType": "AtomicTag",
+          "value": 0.0
+        },
+        {
+          "name": "On",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "Street",
+          "tagType": "AtomicTag",
+          "value": "Belt Line Rd"
+        },
+        {
+          "name": "Longitude",
+          "tagType": "AtomicTag",
+          "value": -96.989
+        },
+        {
+          "name": "RatedWatts",
+          "tagType": "AtomicTag",
+          "value": 100
+        },
+        {
+          "name": "Fault",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "LastUpdate",
+          "tagType": "AtomicTag",
+          "value": 1797300900305
+        },
+        {
+          "name": "Voltage",
+          "tagType": "AtomicTag",
+          "value": 120.2
+        }
+      ],
+      "typeId": "StreetLight"
+    },
+    {
+      "name": "SL-004",
+      "tagType": "UdtInstance",
+      "tags": [
+        {
+          "name": "Fault",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "Zone",
+          "tagType": "AtomicTag",
+          "value": "North"
+        },
+        {
+          "name": "Longitude",
+          "tagType": "AtomicTag",
+          "value": -97.001
+        },
+        {
+          "name": "LastUpdate",
+          "tagType": "AtomicTag",
+          "value": 1797300900305
+        },
+        {
+          "name": "Voltage",
+          "tagType": "AtomicTag",
+          "value": 119.6
+        },
+        {
+          "name": "RatedWatts",
+          "tagType": "AtomicTag",
+          "value": 100
+        },
+        {
+          "name": "FaultCode",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Latitude",
+          "tagType": "AtomicTag",
+          "value": 32.746
+        },
+        {
+          "name": "Street",
+          "tagType": "AtomicTag",
+          "value": "Tarrant Rd"
+        },
+        {
+          "name": "DimLevel",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "PowerW",
+          "tagType": "AtomicTag",
+          "value": 0.0
+        },
+        {
+          "name": "On",
+          "tagType": "AtomicTag",
+          "value": false
+        }
+      ],
+      "typeId": "StreetLight"
+    },
+    {
+      "name": "SL-005",
+      "tagType": "UdtInstance",
+      "tags": [
+        {
+          "name": "RatedWatts",
+          "tagType": "AtomicTag",
+          "value": 100
+        },
+        {
+          "name": "LastUpdate",
+          "tagType": "AtomicTag",
+          "value": 1797300900305
+        },
+        {
+          "name": "Street",
+          "tagType": "AtomicTag",
+          "value": "Great Southwest Pkwy"
+        },
+        {
+          "name": "On",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "Voltage",
+          "tagType": "AtomicTag",
+          "value": 120.0
+        },
+        {
+          "name": "DimLevel",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "PowerW",
+          "tagType": "AtomicTag",
+          "value": 0.0
+        },
+        {
+          "name": "Longitude",
+          "tagType": "AtomicTag",
+          "value": -96.998
+        },
+        {
+          "name": "FaultCode",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Latitude",
+          "tagType": "AtomicTag",
+          "value": 32.746
+        },
+        {
+          "name": "Zone",
+          "tagType": "AtomicTag",
+          "value": "North"
+        },
+        {
+          "name": "Fault",
+          "tagType": "AtomicTag",
+          "value": false
+        }
+      ],
+      "typeId": "StreetLight"
+    },
+    {
+      "name": "SL-001",
+      "tagType": "UdtInstance",
+      "tags": [
+        {
+          "name": "LastUpdate",
+          "tagType": "AtomicTag",
+          "value": 1797300900305
+        },
+        {
+          "name": "RatedWatts",
+          "tagType": "AtomicTag",
+          "value": 100
+        },
+        {
+          "name": "FaultCode",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Voltage",
+          "tagType": "AtomicTag",
+          "value": 120.5
+        },
+        {
+          "name": "Latitude",
+          "tagType": "AtomicTag",
+          "value": 32.746
+        },
+        {
+          "name": "Zone",
+          "tagType": "AtomicTag",
+          "value": "North"
+        },
+        {
+          "name": "Longitude",
+          "tagType": "AtomicTag",
+          "value": -97.01
+        },
+        {
+          "name": "Fault",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "Street",
+          "tagType": "AtomicTag",
+          "value": "Main St"
+        },
+        {
+          "name": "DimLevel",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "On",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "PowerW",
+          "tagType": "AtomicTag",
+          "value": 0.0
+        }
+      ],
+      "typeId": "StreetLight"
+    },
+    {
+      "name": "SL-032",
+      "tagType": "UdtInstance",
+      "tags": [
+        {
+          "name": "PowerW",
+          "tagType": "AtomicTag",
+          "value": 0.0
+        },
+        {
+          "name": "DimLevel",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Voltage",
+          "tagType": "AtomicTag",
+          "value": 118.7
+        },
+        {
+          "name": "RatedWatts",
+          "tagType": "AtomicTag",
+          "value": 100
+        },
+        {
+          "name": "LastUpdate",
+          "tagType": "AtomicTag",
+          "value": 1797300900305
+        },
+        {
+          "name": "Street",
+          "tagType": "AtomicTag",
+          "value": "Carrier Pkwy"
+        },
+        {
+          "name": "Longitude",
+          "tagType": "AtomicTag",
+          "value": -97.007
+        },
+        {
+          "name": "On",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "Zone",
+          "tagType": "AtomicTag",
+          "value": "South"
+        },
+        {
+          "name": "Fault",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "FaultCode",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Latitude",
+          "tagType": "AtomicTag",
+          "value": 32.755
+        }
+      ],
+      "typeId": "StreetLight"
+    },
+    {
+      "name": "SL-043",
+      "tagType": "UdtInstance",
+      "tags": [
+        {
+          "name": "Longitude",
+          "tagType": "AtomicTag",
+          "value": -97.004
+        },
+        {
+          "name": "Street",
+          "tagType": "AtomicTag",
+          "value": "Belt Line Rd"
+        },
+        {
+          "name": "FaultCode",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Latitude",
+          "tagType": "AtomicTag",
+          "value": 32.758
+        },
+        {
+          "name": "Fault",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "Zone",
+          "tagType": "AtomicTag",
+          "value": "South"
+        },
+        {
+          "name": "On",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "LastUpdate",
+          "tagType": "AtomicTag",
+          "value": 1797300900305
+        },
+        {
+          "name": "PowerW",
+          "tagType": "AtomicTag",
+          "value": 0.0
+        },
+        {
+          "name": "DimLevel",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Voltage",
+          "tagType": "AtomicTag",
+          "value": 118.0
+        },
+        {
+          "name": "RatedWatts",
+          "tagType": "AtomicTag",
+          "value": 100
+        }
+      ],
+      "typeId": "StreetLight"
+    },
+    {
+      "name": "SL-027",
+      "tagType": "UdtInstance",
+      "tags": [
+        {
+          "name": "On",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "FaultCode",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Latitude",
+          "tagType": "AtomicTag",
+          "value": 32.752
+        },
+        {
+          "name": "LastUpdate",
+          "tagType": "AtomicTag",
+          "value": 1797300900305
+        },
+        {
+          "name": "Voltage",
+          "tagType": "AtomicTag",
+          "value": 120.2
+        },
+        {
+          "name": "PowerW",
+          "tagType": "AtomicTag",
+          "value": 0.0
+        },
+        {
+          "name": "RatedWatts",
+          "tagType": "AtomicTag",
+          "value": 150
+        },
+        {
+          "name": "DimLevel",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Longitude",
+          "tagType": "AtomicTag",
+          "value": -96.992
+        },
+        {
+          "name": "Street",
+          "tagType": "AtomicTag",
+          "value": "Carrier Pkwy"
+        },
+        {
+          "name": "Fault",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "Zone",
+          "tagType": "AtomicTag",
+          "value": "South"
+        }
+      ],
+      "typeId": "StreetLight"
+    },
+    {
+      "name": "SL-046",
+      "tagType": "UdtInstance",
+      "tags": [
+        {
+          "name": "Fault",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "Longitude",
+          "tagType": "AtomicTag",
+          "value": -96.995
+        },
+        {
+          "name": "PowerW",
+          "tagType": "AtomicTag",
+          "value": 0.0
+        },
+        {
+          "name": "Street",
+          "tagType": "AtomicTag",
+          "value": "Main St"
+        },
+        {
+          "name": "Zone",
+          "tagType": "AtomicTag",
+          "value": "South"
+        },
+        {
+          "name": "FaultCode",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Voltage",
+          "tagType": "AtomicTag",
+          "value": 119.1
+        },
+        {
+          "name": "Latitude",
+          "tagType": "AtomicTag",
+          "value": 32.758
+        },
+        {
+          "name": "LastUpdate",
+          "tagType": "AtomicTag",
+          "value": 1797300900305
+        },
+        {
+          "name": "On",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "DimLevel",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "RatedWatts",
+          "tagType": "AtomicTag",
+          "value": 100
+        }
+      ],
+      "typeId": "StreetLight"
+    },
+    {
+      "name": "SL-037",
+      "tagType": "UdtInstance",
+      "tags": [
+        {
+          "name": "PowerW",
+          "tagType": "AtomicTag",
+          "value": 0.0
+        },
+        {
+          "name": "Fault",
+          "tagType": "AtomicTag",
+          "value": true
+        },
+        {
+          "name": "Street",
+          "tagType": "AtomicTag",
+          "value": "Carrier Pkwy"
+        },
+        {
+          "name": "On",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "DimLevel",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "LastUpdate",
+          "tagType": "AtomicTag",
+          "value": 1797300900305
+        },
+        {
+          "name": "RatedWatts",
+          "tagType": "AtomicTag",
+          "value": 100
+        },
+        {
+          "name": "FaultCode",
+          "tagType": "AtomicTag",
+          "value": 1
+        },
+        {
+          "name": "Voltage",
+          "tagType": "AtomicTag",
+          "value": 121.2
+        },
+        {
+          "name": "Latitude",
+          "tagType": "AtomicTag",
+          "value": 32.755
+        },
+        {
+          "name": "Longitude",
+          "tagType": "AtomicTag",
+          "value": -96.992
+        },
+        {
+          "name": "Zone",
+          "tagType": "AtomicTag",
+          "value": "South"
+        }
+      ],
+      "typeId": "StreetLight"
+    },
+    {
+      "name": "SL-031",
+      "tagType": "UdtInstance",
+      "tags": [
+        {
+          "name": "Zone",
+          "tagType": "AtomicTag",
+          "value": "South"
+        },
+        {
+          "name": "On",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "FaultCode",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Voltage",
+          "tagType": "AtomicTag",
+          "value": 118.9
+        },
+        {
+          "name": "Latitude",
+          "tagType": "AtomicTag",
+          "value": 32.755
+        },
+        {
+          "name": "PowerW",
+          "tagType": "AtomicTag",
+          "value": 0.0
+        },
+        {
+          "name": "DimLevel",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Street",
+          "tagType": "AtomicTag",
+          "value": "Main St"
+        },
+        {
+          "name": "Fault",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "RatedWatts",
+          "tagType": "AtomicTag",
+          "value": 100
+        },
+        {
+          "name": "LastUpdate",
+          "tagType": "AtomicTag",
+          "value": 1797300900305
+        },
+        {
+          "name": "Longitude",
+          "tagType": "AtomicTag",
+          "value": -97.01
+        }
+      ],
+      "typeId": "StreetLight"
+    },
+    {
+      "name": "SL-020",
+      "tagType": "UdtInstance",
+      "tags": [
+        {
+          "name": "LastUpdate",
+          "tagType": "AtomicTag",
+          "value": 1797300900305
+        },
+        {
+          "name": "FaultCode",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Voltage",
+          "tagType": "AtomicTag",
+          "value": 119.6
+        },
+        {
+          "name": "Latitude",
+          "tagType": "AtomicTag",
+          "value": 32.749
+        },
+        {
+          "name": "On",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "Street",
+          "tagType": "AtomicTag",
+          "value": "Great Southwest Pkwy"
+        },
+        {
+          "name": "RatedWatts",
+          "tagType": "AtomicTag",
+          "value": 100
+        },
+        {
+          "name": "DimLevel",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Fault",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "PowerW",
+          "tagType": "AtomicTag",
+          "value": 0.0
+        },
+        {
+          "name": "Longitude",
+          "tagType": "AtomicTag",
+          "value": -96.983
+        },
+        {
+          "name": "Zone",
+          "tagType": "AtomicTag",
+          "value": "North"
+        }
+      ],
+      "typeId": "StreetLight"
+    },
+    {
+      "name": "SL-035",
+      "tagType": "UdtInstance",
+      "tags": [
+        {
+          "name": "Fault",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "DimLevel",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Street",
+          "tagType": "AtomicTag",
+          "value": "Great Southwest Pkwy"
+        },
+        {
+          "name": "PowerW",
+          "tagType": "AtomicTag",
+          "value": 0.0
+        },
+        {
+          "name": "On",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "LastUpdate",
+          "tagType": "AtomicTag",
+          "value": 1797300900305
+        },
+        {
+          "name": "Voltage",
+          "tagType": "AtomicTag",
+          "value": 121.7
+        },
+        {
+          "name": "FaultCode",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Latitude",
+          "tagType": "AtomicTag",
+          "value": 32.755
+        },
+        {
+          "name": "RatedWatts",
+          "tagType": "AtomicTag",
+          "value": 100
+        },
+        {
+          "name": "Zone",
+          "tagType": "AtomicTag",
+          "value": "South"
+        },
+        {
+          "name": "Longitude",
+          "tagType": "AtomicTag",
+          "value": -96.998
+        }
+      ],
+      "typeId": "StreetLight"
+    },
+    {
+      "name": "SL-045",
+      "tagType": "UdtInstance",
+      "tags": [
+        {
+          "name": "Longitude",
+          "tagType": "AtomicTag",
+          "value": -96.998
+        },
+        {
+          "name": "Street",
+          "tagType": "AtomicTag",
+          "value": "Great Southwest Pkwy"
+        },
+        {
+          "name": "Fault",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "Zone",
+          "tagType": "AtomicTag",
+          "value": "South"
+        },
+        {
+          "name": "On",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "FaultCode",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Latitude",
+          "tagType": "AtomicTag",
+          "value": 32.758
+        },
+        {
+          "name": "LastUpdate",
+          "tagType": "AtomicTag",
+          "value": 1797300900305
+        },
+        {
+          "name": "Voltage",
+          "tagType": "AtomicTag",
+          "value": 120.0
+        },
+        {
+          "name": "PowerW",
+          "tagType": "AtomicTag",
+          "value": 0.0
+        },
+        {
+          "name": "RatedWatts",
+          "tagType": "AtomicTag",
+          "value": 150
+        },
+        {
+          "name": "DimLevel",
+          "tagType": "AtomicTag",
+          "value": 0
+        }
+      ],
+      "typeId": "StreetLight"
+    },
+    {
+      "name": "SL-024",
+      "tagType": "UdtInstance",
+      "tags": [
+        {
+          "name": "DimLevel",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Fault",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "PowerW",
+          "tagType": "AtomicTag",
+          "value": 0.0
+        },
+        {
+          "name": "Street",
+          "tagType": "AtomicTag",
+          "value": "Tarrant Rd"
+        },
+        {
+          "name": "On",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "Voltage",
+          "tagType": "AtomicTag",
+          "value": 121.4
+        },
+        {
+          "name": "FaultCode",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Latitude",
+          "tagType": "AtomicTag",
+          "value": 32.752
+        },
+        {
+          "name": "RatedWatts",
+          "tagType": "AtomicTag",
+          "value": 150
+        },
+        {
+          "name": "Zone",
+          "tagType": "AtomicTag",
+          "value": "North"
+        },
+        {
+          "name": "Longitude",
+          "tagType": "AtomicTag",
+          "value": -97.001
+        },
+        {
+          "name": "LastUpdate",
+          "tagType": "AtomicTag",
+          "value": 1797300900305
+        }
+      ],
+      "typeId": "StreetLight"
+    },
+    {
+      "name": "SL-011",
+      "tagType": "UdtInstance",
+      "tags": [
+        {
+          "name": "DimLevel",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Fault",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "On",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "Street",
+          "tagType": "AtomicTag",
+          "value": "Main St"
+        },
+        {
+          "name": "PowerW",
+          "tagType": "AtomicTag",
+          "value": 0.0
+        },
+        {
+          "name": "FaultCode",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Voltage",
+          "tagType": "AtomicTag",
+          "value": 120.0
+        },
+        {
+          "name": "Latitude",
+          "tagType": "AtomicTag",
+          "value": 32.749
+        },
+        {
+          "name": "RatedWatts",
+          "tagType": "AtomicTag",
+          "value": 100
+        },
+        {
+          "name": "Zone",
+          "tagType": "AtomicTag",
+          "value": "North"
+        },
+        {
+          "name": "Longitude",
+          "tagType": "AtomicTag",
+          "value": -97.01
+        },
+        {
+          "name": "LastUpdate",
+          "tagType": "AtomicTag",
+          "value": 1797300900305
+        }
+      ],
+      "typeId": "StreetLight"
+    },
+    {
+      "name": "SL-009",
+      "tagType": "UdtInstance",
+      "tags": [
+        {
+          "name": "Fault",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "Zone",
+          "tagType": "AtomicTag",
+          "value": "North"
+        },
+        {
+          "name": "Longitude",
+          "tagType": "AtomicTag",
+          "value": -96.986
+        },
+        {
+          "name": "FaultCode",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Voltage",
+          "tagType": "AtomicTag",
+          "value": 118.1
+        },
+        {
+          "name": "Latitude",
+          "tagType": "AtomicTag",
+          "value": 32.746
+        },
+        {
+          "name": "LastUpdate",
+          "tagType": "AtomicTag",
+          "value": 1797300900305
+        },
+        {
+          "name": "On",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "DimLevel",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "PowerW",
+          "tagType": "AtomicTag",
+          "value": 0.0
+        },
+        {
+          "name": "Street",
+          "tagType": "AtomicTag",
+          "value": "Tarrant Rd"
+        },
+        {
+          "name": "RatedWatts",
+          "tagType": "AtomicTag",
+          "value": 150
+        }
+      ],
+      "typeId": "StreetLight"
+    },
+    {
+      "name": "SL-016",
+      "tagType": "UdtInstance",
+      "tags": [
+        {
+          "name": "Longitude",
+          "tagType": "AtomicTag",
+          "value": -96.995
+        },
+        {
+          "name": "Street",
+          "tagType": "AtomicTag",
+          "value": "Main St"
+        },
+        {
+          "name": "Voltage",
+          "tagType": "AtomicTag",
+          "value": 121.9
+        },
+        {
+          "name": "DimLevel",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "RatedWatts",
+          "tagType": "AtomicTag",
+          "value": 100
+        },
+        {
+          "name": "Zone",
+          "tagType": "AtomicTag",
+          "value": "North"
+        },
+        {
+          "name": "LastUpdate",
+          "tagType": "AtomicTag",
+          "value": 1797300900305
+        },
+        {
+          "name": "PowerW",
+          "tagType": "AtomicTag",
+          "value": 0.0
+        },
+        {
+          "name": "On",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "FaultCode",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Latitude",
+          "tagType": "AtomicTag",
+          "value": 32.749
+        },
+        {
+          "name": "Fault",
+          "tagType": "AtomicTag",
+          "value": false
+        }
+      ],
+      "typeId": "StreetLight"
+    },
+    {
+      "name": "SL-008",
+      "tagType": "UdtInstance",
+      "tags": [
+        {
+          "name": "PowerW",
+          "tagType": "AtomicTag",
+          "value": 0.0
+        },
+        {
+          "name": "On",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "DimLevel",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "RatedWatts",
+          "tagType": "AtomicTag",
+          "value": 100
+        },
+        {
+          "name": "LastUpdate",
+          "tagType": "AtomicTag",
+          "value": 1797300900305
+        },
+        {
+          "name": "Street",
+          "tagType": "AtomicTag",
+          "value": "Belt Line Rd"
+        },
+        {
+          "name": "Voltage",
+          "tagType": "AtomicTag",
+          "value": 118.4
+        },
+        {
+          "name": "Longitude",
+          "tagType": "AtomicTag",
+          "value": -96.989
+        },
+        {
+          "name": "FaultCode",
+          "tagType": "AtomicTag",
+          "value": 1
+        },
+        {
+          "name": "Latitude",
+          "tagType": "AtomicTag",
+          "value": 32.746
+        },
+        {
+          "name": "Fault",
+          "tagType": "AtomicTag",
+          "value": true
+        },
+        {
+          "name": "Zone",
+          "tagType": "AtomicTag",
+          "value": "North"
+        }
+      ],
+      "typeId": "StreetLight"
+    },
+    {
+      "name": "SL-014",
+      "tagType": "UdtInstance",
+      "tags": [
+        {
+          "name": "Voltage",
+          "tagType": "AtomicTag",
+          "value": 118.7
+        },
+        {
+          "name": "FaultCode",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Latitude",
+          "tagType": "AtomicTag",
+          "value": 32.749
+        },
+        {
+          "name": "RatedWatts",
+          "tagType": "AtomicTag",
+          "value": 100
+        },
+        {
+          "name": "PowerW",
+          "tagType": "AtomicTag",
+          "value": 0.0
+        },
+        {
+          "name": "Street",
+          "tagType": "AtomicTag",
+          "value": "Tarrant Rd"
+        },
+        {
+          "name": "On",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "DimLevel",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Fault",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "Zone",
+          "tagType": "AtomicTag",
+          "value": "North"
+        },
+        {
+          "name": "Longitude",
+          "tagType": "AtomicTag",
+          "value": -97.001
+        },
+        {
+          "name": "LastUpdate",
+          "tagType": "AtomicTag",
+          "value": 1797300900305
+        }
+      ],
+      "typeId": "StreetLight"
+    },
+    {
+      "name": "SL-048",
+      "tagType": "UdtInstance",
+      "tags": [
+        {
+          "name": "LastUpdate",
+          "tagType": "AtomicTag",
+          "value": 1797300900305
+        },
+        {
+          "name": "Voltage",
+          "tagType": "AtomicTag",
+          "value": 118.3
+        },
+        {
+          "name": "FaultCode",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Latitude",
+          "tagType": "AtomicTag",
+          "value": 32.758
+        },
+        {
+          "name": "RatedWatts",
+          "tagType": "AtomicTag",
+          "value": 150
+        },
+        {
+          "name": "Zone",
+          "tagType": "AtomicTag",
+          "value": "South"
+        },
+        {
+          "name": "Street",
+          "tagType": "AtomicTag",
+          "value": "Belt Line Rd"
+        },
+        {
+          "name": "PowerW",
+          "tagType": "AtomicTag",
+          "value": 0.0
+        },
+        {
+          "name": "On",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "Fault",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "DimLevel",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Longitude",
+          "tagType": "AtomicTag",
+          "value": -96.989
+        }
+      ],
+      "typeId": "StreetLight"
+    },
+    {
+      "name": "SL-049",
+      "tagType": "UdtInstance",
+      "tags": [
+        {
+          "name": "LastUpdate",
+          "tagType": "AtomicTag",
+          "value": 1797300900305
+        },
+        {
+          "name": "RatedWatts",
+          "tagType": "AtomicTag",
+          "value": 100
+        },
+        {
+          "name": "FaultCode",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Voltage",
+          "tagType": "AtomicTag",
+          "value": 120.0
+        },
+        {
+          "name": "Latitude",
+          "tagType": "AtomicTag",
+          "value": 32.758
+        },
+        {
+          "name": "Zone",
+          "tagType": "AtomicTag",
+          "value": "South"
+        },
+        {
+          "name": "Longitude",
+          "tagType": "AtomicTag",
+          "value": -96.986
+        },
+        {
+          "name": "Fault",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "Street",
+          "tagType": "AtomicTag",
+          "value": "Tarrant Rd"
+        },
+        {
+          "name": "DimLevel",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "On",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "PowerW",
+          "tagType": "AtomicTag",
+          "value": 0.0
+        }
+      ],
+      "typeId": "StreetLight"
+    },
+    {
+      "name": "SL-038",
+      "tagType": "UdtInstance",
+      "tags": [
+        {
+          "name": "PowerW",
+          "tagType": "AtomicTag",
+          "value": 0.0
+        },
+        {
+          "name": "DimLevel",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Zone",
+          "tagType": "AtomicTag",
+          "value": "South"
+        },
+        {
+          "name": "On",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "Fault",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "FaultCode",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Latitude",
+          "tagType": "AtomicTag",
+          "value": 32.755
+        },
+        {
+          "name": "RatedWatts",
+          "tagType": "AtomicTag",
+          "value": 100
+        },
+        {
+          "name": "Street",
+          "tagType": "AtomicTag",
+          "value": "Belt Line Rd"
+        },
+        {
+          "name": "LastUpdate",
+          "tagType": "AtomicTag",
+          "value": 1797300900305
+        },
+        {
+          "name": "Longitude",
+          "tagType": "AtomicTag",
+          "value": -96.989
+        },
+        {
+          "name": "Voltage",
+          "tagType": "AtomicTag",
+          "value": 120.2
+        }
+      ],
+      "typeId": "StreetLight"
+    },
+    {
+      "name": "SL-026",
+      "tagType": "UdtInstance",
+      "tags": [
+        {
+          "name": "Fault",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "PowerW",
+          "tagType": "AtomicTag",
+          "value": 0.0
+        },
+        {
+          "name": "Longitude",
+          "tagType": "AtomicTag",
+          "value": -96.995
+        },
+        {
+          "name": "DimLevel",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "RatedWatts",
+          "tagType": "AtomicTag",
+          "value": 100
+        },
+        {
+          "name": "LastUpdate",
+          "tagType": "AtomicTag",
+          "value": 1797300900305
+        },
+        {
+          "name": "Voltage",
+          "tagType": "AtomicTag",
+          "value": 118.2
+        },
+        {
+          "name": "On",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "Street",
+          "tagType": "AtomicTag",
+          "value": "Main St"
+        },
+        {
+          "name": "Zone",
+          "tagType": "AtomicTag",
+          "value": "South"
+        },
+        {
+          "name": "FaultCode",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Latitude",
+          "tagType": "AtomicTag",
+          "value": 32.752
+        }
+      ],
+      "typeId": "StreetLight"
+    },
+    {
+      "name": "SL-017",
+      "tagType": "UdtInstance",
+      "tags": [
+        {
+          "name": "PowerW",
+          "tagType": "AtomicTag",
+          "value": 0.0
+        },
+        {
+          "name": "Fault",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "DimLevel",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Zone",
+          "tagType": "AtomicTag",
+          "value": "North"
+        },
+        {
+          "name": "On",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "Street",
+          "tagType": "AtomicTag",
+          "value": "Carrier Pkwy"
+        },
+        {
+          "name": "FaultCode",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Latitude",
+          "tagType": "AtomicTag",
+          "value": 32.749
+        },
+        {
+          "name": "LastUpdate",
+          "tagType": "AtomicTag",
+          "value": 1797300900305
+        },
+        {
+          "name": "RatedWatts",
+          "tagType": "AtomicTag",
+          "value": 100
+        },
+        {
+          "name": "Longitude",
+          "tagType": "AtomicTag",
+          "value": -96.992
+        },
+        {
+          "name": "Voltage",
+          "tagType": "AtomicTag",
+          "value": 121.8
+        }
+      ],
+      "typeId": "StreetLight"
+    },
+    {
+      "name": "SL-050",
+      "tagType": "UdtInstance",
+      "tags": [
+        {
+          "name": "Longitude",
+          "tagType": "AtomicTag",
+          "value": -96.983
+        },
+        {
+          "name": "PowerW",
+          "tagType": "AtomicTag",
+          "value": 0.0
+        },
+        {
+          "name": "Street",
+          "tagType": "AtomicTag",
+          "value": "Great Southwest Pkwy"
+        },
+        {
+          "name": "DimLevel",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "RatedWatts",
+          "tagType": "AtomicTag",
+          "value": 100
+        },
+        {
+          "name": "FaultCode",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Latitude",
+          "tagType": "AtomicTag",
+          "value": 32.758
+        },
+        {
+          "name": "Voltage",
+          "tagType": "AtomicTag",
+          "value": 119.5
+        },
+        {
+          "name": "LastUpdate",
+          "tagType": "AtomicTag",
+          "value": 1797300900305
+        },
+        {
+          "name": "On",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "Zone",
+          "tagType": "AtomicTag",
+          "value": "South"
+        },
+        {
+          "name": "Fault",
+          "tagType": "AtomicTag",
+          "value": false
+        }
+      ],
+      "typeId": "StreetLight"
+    },
+    {
+      "name": "SL-034",
+      "tagType": "UdtInstance",
+      "tags": [
+        {
+          "name": "Street",
+          "tagType": "AtomicTag",
+          "value": "Tarrant Rd"
+        },
+        {
+          "name": "RatedWatts",
+          "tagType": "AtomicTag",
+          "value": 100
+        },
+        {
+          "name": "Longitude",
+          "tagType": "AtomicTag",
+          "value": -97.001
+        },
+        {
+          "name": "Voltage",
+          "tagType": "AtomicTag",
+          "value": 120.4
+        },
+        {
+          "name": "LastUpdate",
+          "tagType": "AtomicTag",
+          "value": 1797300900305
+        },
+        {
+          "name": "DimLevel",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "PowerW",
+          "tagType": "AtomicTag",
+          "value": 0.0
+        },
+        {
+          "name": "Zone",
+          "tagType": "AtomicTag",
+          "value": "South"
+        },
+        {
+          "name": "FaultCode",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Latitude",
+          "tagType": "AtomicTag",
+          "value": 32.755
+        },
+        {
+          "name": "Fault",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "On",
+          "tagType": "AtomicTag",
+          "value": false
+        }
+      ],
+      "typeId": "StreetLight"
+    },
+    {
+      "name": "SL-039",
+      "tagType": "UdtInstance",
+      "tags": [
+        {
+          "name": "DimLevel",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "PowerW",
+          "tagType": "AtomicTag",
+          "value": 0.0
+        },
+        {
+          "name": "Zone",
+          "tagType": "AtomicTag",
+          "value": "South"
+        },
+        {
+          "name": "LastUpdate",
+          "tagType": "AtomicTag",
+          "value": 1797300900305
+        },
+        {
+          "name": "Voltage",
+          "tagType": "AtomicTag",
+          "value": 119.7
+        },
+        {
+          "name": "Street",
+          "tagType": "AtomicTag",
+          "value": "Tarrant Rd"
+        },
+        {
+          "name": "RatedWatts",
+          "tagType": "AtomicTag",
+          "value": 150
+        },
+        {
+          "name": "Longitude",
+          "tagType": "AtomicTag",
+          "value": -96.986
+        },
+        {
+          "name": "FaultCode",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Latitude",
+          "tagType": "AtomicTag",
+          "value": 32.755
+        },
+        {
+          "name": "On",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "Fault",
+          "tagType": "AtomicTag",
+          "value": false
+        }
+      ],
+      "typeId": "StreetLight"
+    },
+    {
+      "name": "SL-042",
+      "tagType": "UdtInstance",
+      "tags": [
+        {
+          "name": "FaultCode",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Voltage",
+          "tagType": "AtomicTag",
+          "value": 120.7
+        },
+        {
+          "name": "Latitude",
+          "tagType": "AtomicTag",
+          "value": 32.758
+        },
+        {
+          "name": "LastUpdate",
+          "tagType": "AtomicTag",
+          "value": 1797300900305
+        },
+        {
+          "name": "On",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "Zone",
+          "tagType": "AtomicTag",
+          "value": "South"
+        },
+        {
+          "name": "Longitude",
+          "tagType": "AtomicTag",
+          "value": -97.007
+        },
+        {
+          "name": "Fault",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "DimLevel",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "PowerW",
+          "tagType": "AtomicTag",
+          "value": 0.0
+        },
+        {
+          "name": "Street",
+          "tagType": "AtomicTag",
+          "value": "Carrier Pkwy"
+        },
+        {
+          "name": "RatedWatts",
+          "tagType": "AtomicTag",
+          "value": 150
+        }
+      ],
+      "typeId": "StreetLight"
+    },
+    {
+      "name": "SL-041",
+      "tagType": "UdtInstance",
+      "tags": [
+        {
+          "name": "Longitude",
+          "tagType": "AtomicTag",
+          "value": -97.01
+        },
+        {
+          "name": "Fault",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "RatedWatts",
+          "tagType": "AtomicTag",
+          "value": 100
+        },
+        {
+          "name": "PowerW",
+          "tagType": "AtomicTag",
+          "value": 0.0
+        },
+        {
+          "name": "Street",
+          "tagType": "AtomicTag",
+          "value": "Main St"
+        },
+        {
+          "name": "Zone",
+          "tagType": "AtomicTag",
+          "value": "South"
+        },
+        {
+          "name": "On",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "DimLevel",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "FaultCode",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Voltage",
+          "tagType": "AtomicTag",
+          "value": 119.0
+        },
+        {
+          "name": "Latitude",
+          "tagType": "AtomicTag",
+          "value": 32.758
+        },
+        {
+          "name": "LastUpdate",
+          "tagType": "AtomicTag",
+          "value": 1797300900305
+        }
+      ],
+      "typeId": "StreetLight"
+    },
+    {
+      "name": "SL-030",
+      "tagType": "UdtInstance",
+      "tags": [
+        {
+          "name": "PowerW",
+          "tagType": "AtomicTag",
+          "value": 0.0
+        },
+        {
+          "name": "Zone",
+          "tagType": "AtomicTag",
+          "value": "South"
+        },
+        {
+          "name": "Longitude",
+          "tagType": "AtomicTag",
+          "value": -96.983
+        },
+        {
+          "name": "FaultCode",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Latitude",
+          "tagType": "AtomicTag",
+          "value": 32.752
+        },
+        {
+          "name": "Fault",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "Voltage",
+          "tagType": "AtomicTag",
+          "value": 120.6
+        },
+        {
+          "name": "LastUpdate",
+          "tagType": "AtomicTag",
+          "value": 1797300900305
+        },
+        {
+          "name": "Street",
+          "tagType": "AtomicTag",
+          "value": "Great Southwest Pkwy"
+        },
+        {
+          "name": "On",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "DimLevel",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "RatedWatts",
+          "tagType": "AtomicTag",
+          "value": 150
+        }
+      ],
+      "typeId": "StreetLight"
+    },
+    {
+      "name": "SL-013",
+      "tagType": "UdtInstance",
+      "tags": [
+        {
+          "name": "RatedWatts",
+          "tagType": "AtomicTag",
+          "value": 100
+        },
+        {
+          "name": "Voltage",
+          "tagType": "AtomicTag",
+          "value": 119.0
+        },
+        {
+          "name": "FaultCode",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Latitude",
+          "tagType": "AtomicTag",
+          "value": 32.749
+        },
+        {
+          "name": "On",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "Street",
+          "tagType": "AtomicTag",
+          "value": "Belt Line Rd"
+        },
+        {
+          "name": "PowerW",
+          "tagType": "AtomicTag",
+          "value": 0.0
+        },
+        {
+          "name": "DimLevel",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Fault",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "Zone",
+          "tagType": "AtomicTag",
+          "value": "North"
+        },
+        {
+          "name": "LastUpdate",
+          "tagType": "AtomicTag",
+          "value": 1797300900305
+        },
+        {
+          "name": "Longitude",
+          "tagType": "AtomicTag",
+          "value": -97.004
+        }
+      ],
+      "typeId": "StreetLight"
+    },
+    {
+      "name": "SL-022",
+      "tagType": "UdtInstance",
+      "tags": [
+        {
+          "name": "FaultCode",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Voltage",
+          "tagType": "AtomicTag",
+          "value": 119.8
+        },
+        {
+          "name": "Latitude",
+          "tagType": "AtomicTag",
+          "value": 32.752
+        },
+        {
+          "name": "On",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "LastUpdate",
+          "tagType": "AtomicTag",
+          "value": 1797300900305
+        },
+        {
+          "name": "DimLevel",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "RatedWatts",
+          "tagType": "AtomicTag",
+          "value": 100
+        },
+        {
+          "name": "Fault",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "PowerW",
+          "tagType": "AtomicTag",
+          "value": 0.0
+        },
+        {
+          "name": "Longitude",
+          "tagType": "AtomicTag",
+          "value": -97.007
+        },
+        {
+          "name": "Street",
+          "tagType": "AtomicTag",
+          "value": "Carrier Pkwy"
+        },
+        {
+          "name": "Zone",
+          "tagType": "AtomicTag",
+          "value": "North"
+        }
+      ],
+      "typeId": "StreetLight"
+    },
+    {
+      "name": "SL-006",
+      "tagType": "UdtInstance",
+      "tags": [
+        {
+          "name": "LastUpdate",
+          "tagType": "AtomicTag",
+          "value": 1797300900305
+        },
+        {
+          "name": "Zone",
+          "tagType": "AtomicTag",
+          "value": "North"
+        },
+        {
+          "name": "Street",
+          "tagType": "AtomicTag",
+          "value": "Main St"
+        },
+        {
+          "name": "On",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "FaultCode",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Latitude",
+          "tagType": "AtomicTag",
+          "value": 32.746
+        },
+        {
+          "name": "PowerW",
+          "tagType": "AtomicTag",
+          "value": 0.0
+        },
+        {
+          "name": "Fault",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "DimLevel",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Longitude",
+          "tagType": "AtomicTag",
+          "value": -96.995
+        },
+        {
+          "name": "RatedWatts",
+          "tagType": "AtomicTag",
+          "value": 150
+        },
+        {
+          "name": "Voltage",
+          "tagType": "AtomicTag",
+          "value": 121.9
+        }
+      ],
+      "typeId": "StreetLight"
+    },
+    {
+      "name": "SL-012",
+      "tagType": "UdtInstance",
+      "tags": [
+        {
+          "name": "PowerW",
+          "tagType": "AtomicTag",
+          "value": 0.0
+        },
+        {
+          "name": "DimLevel",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "On",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "Zone",
+          "tagType": "AtomicTag",
+          "value": "North"
+        },
+        {
+          "name": "Fault",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "FaultCode",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Latitude",
+          "tagType": "AtomicTag",
+          "value": 32.749
+        },
+        {
+          "name": "RatedWatts",
+          "tagType": "AtomicTag",
+          "value": 150
+        },
+        {
+          "name": "LastUpdate",
+          "tagType": "AtomicTag",
+          "value": 1797300900305
+        },
+        {
+          "name": "Street",
+          "tagType": "AtomicTag",
+          "value": "Carrier Pkwy"
+        },
+        {
+          "name": "Longitude",
+          "tagType": "AtomicTag",
+          "value": -97.007
+        },
+        {
+          "name": "Voltage",
+          "tagType": "AtomicTag",
+          "value": 121.9
+        }
+      ],
+      "typeId": "StreetLight"
+    },
+    {
+      "name": "SL-040",
+      "tagType": "UdtInstance",
+      "tags": [
+        {
+          "name": "PowerW",
+          "tagType": "AtomicTag",
+          "value": 0.0
+        },
+        {
+          "name": "Fault",
+          "tagType": "AtomicTag",
+          "value": true
+        },
+        {
+          "name": "DimLevel",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Zone",
+          "tagType": "AtomicTag",
+          "value": "South"
+        },
+        {
+          "name": "Street",
+          "tagType": "AtomicTag",
+          "value": "Great Southwest Pkwy"
+        },
+        {
+          "name": "On",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "FaultCode",
+          "tagType": "AtomicTag",
+          "value": 1
+        },
+        {
+          "name": "Latitude",
+          "tagType": "AtomicTag",
+          "value": 32.755
+        },
+        {
+          "name": "LastUpdate",
+          "tagType": "AtomicTag",
+          "value": 1797300900305
+        },
+        {
+          "name": "Longitude",
+          "tagType": "AtomicTag",
+          "value": -96.983
+        },
+        {
+          "name": "RatedWatts",
+          "tagType": "AtomicTag",
+          "value": 100
+        },
+        {
+          "name": "Voltage",
+          "tagType": "AtomicTag",
+          "value": 119.3
+        }
+      ],
+      "typeId": "StreetLight"
+    },
+    {
+      "name": "SL-047",
+      "tagType": "UdtInstance",
+      "tags": [
+        {
+          "name": "FaultCode",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Voltage",
+          "tagType": "AtomicTag",
+          "value": 118.1
+        },
+        {
+          "name": "Latitude",
+          "tagType": "AtomicTag",
+          "value": 32.758
+        },
+        {
+          "name": "RatedWatts",
+          "tagType": "AtomicTag",
+          "value": 100
+        },
+        {
+          "name": "On",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "PowerW",
+          "tagType": "AtomicTag",
+          "value": 0.0
+        },
+        {
+          "name": "Street",
+          "tagType": "AtomicTag",
+          "value": "Carrier Pkwy"
+        },
+        {
+          "name": "DimLevel",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Fault",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "Zone",
+          "tagType": "AtomicTag",
+          "value": "South"
+        },
+        {
+          "name": "Longitude",
+          "tagType": "AtomicTag",
+          "value": -96.992
+        },
+        {
+          "name": "LastUpdate",
+          "tagType": "AtomicTag",
+          "value": 1797300900305
+        }
+      ],
+      "typeId": "StreetLight"
+    },
+    {
+      "name": "SL-023",
+      "tagType": "UdtInstance",
+      "tags": [
+        {
+          "name": "Longitude",
+          "tagType": "AtomicTag",
+          "value": -97.004
+        },
+        {
+          "name": "RatedWatts",
+          "tagType": "AtomicTag",
+          "value": 100
+        },
+        {
+          "name": "Fault",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "FaultCode",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Latitude",
+          "tagType": "AtomicTag",
+          "value": 32.752
+        },
+        {
+          "name": "PowerW",
+          "tagType": "AtomicTag",
+          "value": 0.0
+        },
+        {
+          "name": "Street",
+          "tagType": "AtomicTag",
+          "value": "Belt Line Rd"
+        },
+        {
+          "name": "On",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "Zone",
+          "tagType": "AtomicTag",
+          "value": "North"
+        },
+        {
+          "name": "DimLevel",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "LastUpdate",
+          "tagType": "AtomicTag",
+          "value": 1797300900305
+        },
+        {
+          "name": "Voltage",
+          "tagType": "AtomicTag",
+          "value": 118.0
+        }
+      ],
+      "typeId": "StreetLight"
+    },
+    {
+      "name": "SL-003",
+      "tagType": "UdtInstance",
+      "tags": [
+        {
+          "name": "LastUpdate",
+          "tagType": "AtomicTag",
+          "value": 1797300900305
+        },
+        {
+          "name": "Voltage",
+          "tagType": "AtomicTag",
+          "value": 120.2
+        },
+        {
+          "name": "FaultCode",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Latitude",
+          "tagType": "AtomicTag",
+          "value": 32.746
+        },
+        {
+          "name": "RatedWatts",
+          "tagType": "AtomicTag",
+          "value": 150
+        },
+        {
+          "name": "Zone",
+          "tagType": "AtomicTag",
+          "value": "North"
+        },
+        {
+          "name": "Longitude",
+          "tagType": "AtomicTag",
+          "value": -97.004
+        },
+        {
+          "name": "Fault",
+          "tagType": "AtomicTag",
+          "value": false
+        },
+        {
+          "name": "DimLevel",
+          "tagType": "AtomicTag",
+          "value": 0
+        },
+        {
+          "name": "Street",
+          "tagType": "AtomicTag",
+          "value": "Belt Line Rd"
+        },
+        {
+          "name": "PowerW",
+          "tagType": "AtomicTag",
+          "value": 0.0
+        },
+        {
+          "name": "On",
+          "tagType": "AtomicTag",
+          "value": false
+        }
+      ],
+      "typeId": "StreetLight"
+    }
+  ]
+}
