@@ -7,7 +7,17 @@ The street lights are simulated, but the architecture, data flow and reporting m
 ![Dashboard](docs/screenshots/dashboard.png)
 
 ---
+## Screenshots
 
+| Live map | Power history |
+|---|---|
+| ![Map](docs/screenshots/map.png) | ![Power chart](docs/screenshots/power_chart.png) |
+
+**Fault history report (T-SQL)**
+
+![SQL fault report](docs/screenshots/sql_reports.png)
+
+---
 ## Architecture
 
 ```mermaid
